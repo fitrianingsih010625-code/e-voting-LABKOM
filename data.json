@@ -1,0 +1,37 @@
+{
+    "pemilihList": [],
+    "kandidatList": [
+        {
+            "id": "k1",
+            "nama": "INTAN PURNAMA",
+            "jumlahSuara": 0,
+            "poto": "/candidates/INTAN_PURNAMA.png",
+            "visi": "Menjadikan laboratorium komputer sebagai tempat belajar yang modern, nyaman, disiplin, dan mendukung pengembangan keterampilan teknologi bagi seluruh siswa.",
+            "misi": "1. Menjaga kebersihan dan kerapihan laboratorium komputer.\n2. Meningkatkan kedisiplinan penggunaan fasilitas laboratorium.\n3. Membantu siswa memahami penggunaan komputer dan teknologi dengan baik."
+        },
+        {
+            "id": "k2",
+            "nama": "ZAHARANI PUTRI",
+            "jumlahSuara": 0,
+            "poto": "/candidates/ZAHARANI_PUTRI.png",
+            "visi": "Mewujudkan laboratorium komputer yang aktif, tertib, dan menjadi pusat pengembangan kreativitas digital siswa.",
+            "misi": "1. Mengoptimalkan penggunaan fasilitas komputer untuk kegiatan pembelajaran.\n2. Membuat program kerja yang menarik dan bermanfaat bagi siswa.\n3. Menumbuhkan rasa tanggung jawab dalam menjaga peralatan laboratorium."
+        },
+        {
+            "id": "k3",
+            "nama": "Dini Aprilianti",
+            "jumlahSuara": 0,
+            "poto": "/candidates/DINI_APRILIANTI.png",
+            "visi": "Menjadikan laboratorium komputer sebagai sarana pembelajaran teknologi yang maju, aman, dan berkualitas.",
+            "misi": "1. Meningkatkan kualitas pelayanan laboratorium komputer.\n2. Mengutamakan keamanan dan perawatan perangkat komputer secara rutin."
+        }
+    ],
+    "users": [
+        {
+            "username": "admin",
+            "password": "admin123",
+            "role": "admin",
+            "fullName": "Administrator"
+        }
+    ]
+}
