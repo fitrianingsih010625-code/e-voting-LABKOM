@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "tsx server.ts",
     "build": "vite build",
+    "postbuild": "powershell -c \"Copy-Item -Path public/candidates -Destination dist/candidates -Recurse -Force\"",
     "preview": "vite preview",
     "test": "tsx src/run-tests.ts",
     "clean": "rm -rf dist",
