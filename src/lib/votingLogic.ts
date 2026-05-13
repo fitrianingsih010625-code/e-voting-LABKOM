@@ -64,8 +64,14 @@ export class VotingSystem {
     this.init();
   }
 
+  private hasLocalStorage(): boolean {
+    return typeof localStorage !== "undefined";
+  }
+
   private async init() {
-    this.loadFromLocalStorage();
+    if (this.hasLocalStorage()) {
+      this.loadFromLocalStorage();
+    }
     await this.loadFromServer();
     
     // Default admin if no users exist
@@ -88,7 +94,9 @@ export class VotingSystem {
       kandidatList: this.kandidatList,
       users: this.users
     };
-    localStorage.setItem('labkom_voting_data', JSON.stringify(data));
+    if (this.hasLocalStorage()) {
+      localStorage.setItem('labkom_voting_data', JSON.stringify(data));
+    }
     try {
       await fetch('/api/voting-data', {
         method: 'POST',
@@ -128,6 +136,8 @@ export class VotingSystem {
   }
 
   private loadFromLocalStorage(): void {
+    if (!this.hasLocalStorage()) return;
+
     const data = localStorage.getItem('labkom_voting_data');
     if (data) {
       try {
